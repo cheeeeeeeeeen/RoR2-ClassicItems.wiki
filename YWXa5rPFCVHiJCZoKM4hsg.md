@@ -1,4 +1,4 @@
-### [Chen.ClassicItems](./xeu4S0yNjk4zZlj9T72lMw.md 'Chen.ClassicItems').[ArmsRace](./ErdCitq9S2l6d+3YgT2rJg.md 'Chen.ClassicItems.ArmsRace')
+### [Chen.ClassicItems](./xeu4S0yNjk4zZlj9T72lMw 'Chen.ClassicItems').[ArmsRace](./ErdCitq9S2l6d+3YgT2rJg 'Chen.ClassicItems.ArmsRace')
 ## ArmsRace.TriggerArtillery(RoR2.CharacterBody, float, bool, RoR2.ProcChainMask) Method
 Used to trigger Arms Race effect in launching artillery.  
 ```csharp

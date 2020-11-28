@@ -1,3 +1,3 @@
 - [Home](./Home 'Home')
-- [API Documentation](./xeu4S0yNjk4zZlj9T72lMw 'Chen.ClassicItems')
+- [API Documentation](https://cheeeeeeeeeen.github.io/RoR2-ClassicItems/)
 - [Contact](https://github.com/cheeeeeeeeeen/RoR2-ClassicItems#contact)

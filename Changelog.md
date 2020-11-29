@@ -1,3 +1,22 @@
+**2.3.1**
+- Add a config option about the Imp Vanguard's Spawn position. It now defaults to spawn like the Imp Soldiers.
+- Refactor the Spawn Queue of the Imps spawned by the Artifact of Origin.
+- Integrate newer helpers from ChensHelpers.
+
+**2.3.0**
+- Implement API for Drone Repair Kit to support custom drones.
+- Allow Drone Repair Kit to use TILER2 helpers instead of hooking in RecalculateStats.
+- Recompile for some breaking changes and a fatal bug found in ChensHelpers.
+- Fully document the mod for interested mod creators.
+- Fix a bug in Distortion about not changing the skills in seconds but in hours.
+
+**2.2.13**
+- Integrate ChensHelpers mod.
+- There should be no notable change except for better documentation and cleaner code. Potential undiscovered bugs could be fixed.
+
+**2.2.12**
+- Fix a huge and nasty bug found in the Artifact of Origin when played in multiplayer.
+
 **2.2.11**
 - Fix a "fatal" bug that might make it hard to report bugs due to logging not working.
 - Generate documentation for API. Wiki created for this as well.

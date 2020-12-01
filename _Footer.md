@@ -1,1 +1,1 @@
-[Home](./Home 'Home') | [API Documentation](https://cheeeeeeeeeen.github.io/RoR2-ClassicItems/) | [Contact](https://github.com/cheeeeeeeeeen/RoR2-ClassicItems#contact) | [Changelog](./Changelog 'Changelog')
+[Home](./Home 'Home') | [API Documentation](https://cheeeeeeeeeen.github.io/RoR2-ClassicItems/) | [API References](./Quick-References) | [Features](./Features) | [Contact](./Contact-&-Credits) | [Changelog](./Changelog 'Changelog')

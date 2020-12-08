@@ -1,3 +1,7 @@
+**2.3.4**
+- Integrate Queue Processors from ChensHelpers.
+- Also improve on the implementation for Origin Imp spawning so that it has less processes.
+
 **2.3.3**
 - Integrate the change from ChensHelpers so that Drone Repair Kit will allow Equipment Drones to heal allied drones under the same owner.
 

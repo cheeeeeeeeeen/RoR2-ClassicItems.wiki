@@ -1,3 +1,9 @@
+**3.0.1**
+- Add some content to content packs as defined.
+
+**3.0.0**
+- Update the mod so that it is playable after the anniversary update.
+
 **2.3.1**
 - Add a config option about the Imp Vanguard's Spawn position. It now defaults to spawn like the Imp Soldiers.
 - Refactor the Spawn Queue of the Imps spawned by the Artifact of Origin.

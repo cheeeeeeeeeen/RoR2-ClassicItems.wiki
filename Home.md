@@ -5,8 +5,9 @@
 3. Modify the Pre-build and Post-build events according to your environment, or remove them completely.
 4. Create a new branch, then code your features or changes from there.
 5. If you have additional custom assets, add them as separate bundles and register them by code appropriately.
-6. Commit your changes and push it to your branch.
-7. Create a pull request from your branch to this repository's master branch.
+6. Document the public API. You are required to document code with `public` (or `protected`) modifiers.
+7. Commit your changes and push it to your branch.
+8. Create a pull request from your branch to this repository's master branch.
 
 ## Mod API for other Mod Creators
 

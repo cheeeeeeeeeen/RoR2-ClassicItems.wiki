@@ -4,6 +4,22 @@
 **3.0.0**
 - Update the mod so that it is playable after the anniversary update.
 
+**2.3.5**
+- Improve namespaces on the project so that the code is readable, and follows best practices.
+- Major changes in API due to namespace change. Refer to the code documentation for the new one.
+- Add a config option for determining batch spawning for Artifact of Origin.
+
+**2.3.4**
+- Integrate Queue Processors from ChensHelpers.
+- Also improve on the implementation for Origin Imp spawning so that it has less processes.
+
+**2.3.3**
+- Integrate the change from ChensHelpers so that Drone Repair Kit will allow Equipment Drones to heal allied drones under the same owner.
+
+**2.3.2**
+- Include the XML into the packaging of the mod.
+- Small non-required update for ChensHelpers.
+
 **2.3.1**
 - Add a config option about the Imp Vanguard's Spawn position. It now defaults to spawn like the Imp Soldiers.
 - Refactor the Spawn Queue of the Imps spawned by the Artifact of Origin.

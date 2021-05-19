@@ -1,3 +1,9 @@
+**3.0.3**
+- Fix a bug where COmpat with BetterUI is being neglected due to using item index.
+
+**3.0.2**
+- Fix a bug where the console is complaining about Imps from Origin being invalid.
+
 **3.0.1**
 - Add some content to content packs as defined.
 

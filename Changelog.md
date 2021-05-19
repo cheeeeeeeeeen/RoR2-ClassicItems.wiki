@@ -1,5 +1,5 @@
 **3.0.3**
-- Fix a bug where COmpat with BetterUI is being neglected due to using item index.
+- Fix a bug where Compat with BetterUI is being neglected due to using item index.
 
 **3.0.2**
 - Fix a bug where the console is complaining about Imps from Origin being invalid.

@@ -1,3 +1,9 @@
+**3.0.5**
+- Update the code so that it works with the latest TILER2 and ClassicItems.
+
+**3.0.4**
+- Update the code so that it works with latest R2API.
+
 **3.0.3**
 - Fix a bug where Compat with BetterUI is being neglected due to using item index.
 

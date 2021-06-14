@@ -1,3 +1,6 @@
+**3.0.6**
+- Fix Arms Race Null Reference Exceptions.
+
 **3.0.5**
 - Update the code so that it works with the latest TILER2 and ClassicItems.
 

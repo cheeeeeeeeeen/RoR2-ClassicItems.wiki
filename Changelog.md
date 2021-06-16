@@ -1,3 +1,8 @@
+**3.0.7**
+- Integrate changes from ChensHelpers regarding GenericContentPackProvider.
+- Also update DefaultDocumentation so that there would be now a setup that is less tedious to deploy.
+- Ban Tesla Coil, Dio's Best Friend and Thallium from Origin Imps. These made people cry.
+
 **3.0.6**
 - Fix Arms Race Null Reference Exceptions.
 

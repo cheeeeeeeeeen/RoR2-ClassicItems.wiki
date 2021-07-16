@@ -1,3 +1,7 @@
+**3.0.9**
+- Make Origin Imps use HGStandard shaders.
+- Origin Imps do not look shiny like the originals yet, but they so far work.
+
 **3.0.8**
 - Update the code so that it works after the breaking changes of Chen's Helpers.
 

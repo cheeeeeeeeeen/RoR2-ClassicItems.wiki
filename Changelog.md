@@ -1,3 +1,11 @@
+**3.1.1**
+- Update the code from deprecation.
+- Remove tests to reduce complexity for new maintainers to take over.
+
+**3.1.0**
+- Update the code to a working state since the updates.
+- Some parts of the code still has warnings.
+
 **3.0.9**
 - Make Origin Imps use HGStandard shaders.
 - Origin Imps do not look shiny like the originals yet, but they so far work.

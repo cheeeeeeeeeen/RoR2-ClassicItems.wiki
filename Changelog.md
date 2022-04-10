@@ -1,3 +1,6 @@
+**3.1.2**
+- Add checks for Distortion artifact logic so that exceptions won't occur.
+
 **3.1.1**
 - Update the code from deprecation.
 - Remove tests to reduce complexity for new maintainers to take over.
